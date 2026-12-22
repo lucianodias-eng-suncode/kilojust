@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kilojust: which one is really cheaper?</title>
+  <meta name="description" content="Offline unit price comparator and budget cart. Your data stays on your device.">
+  <meta name="theme-color" content="#9a3412">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>Kilojust</h1>
+  <p data-t="tagline"></p>
+  <div class="row">
+    <label><span data-t="language"></span><select id="language"><option value="en">English</option><option value="pt">Português (BR)</option><option value="fr">Français</option></select></label>
+    <label><span data-t="currency"></span><select id="currency"><option>USD</option><option>BRL</option><option>EUR</option></select></label>
+  </div>
+</header>
+<main>
+  <div class="offers">
+    <fieldset>
+      <legend data-t="offerA"></legend>
+      <label><span data-t="price"></span><input id="a-price" inputmode="decimal" maxlength="12"></label>
+      <label><span data-t="size"></span><input id="a-size" inputmode="decimal" maxlength="12"></label>
+      <label><span data-t="unit"></span><select id="a-unit"></select></label>
+      <div class="row">
+        <label><span data-t="take"></span><input id="a-take" inputmode="numeric" maxlength="2" value="1"></label>
+        <label><span data-t="pay"></span><input id="a-pay" inputmode="numeric" maxlength="2" value="1"></label>
+      </div>
+      <output id="a-result"></output>
+    </fieldset>
+    <fieldset>
+      <legend data-t="offerB"></legend>
+      <label><span data-t="price"></span><input id="b-price" inputmode="decimal" maxlength="12"></label>
+      <label><span data-t="size"></span><input id="b-size" inputmode="decimal" maxlength="12"></label>
+      <label><span data-t="unit"></span><select id="b-unit"></select></label>
+      <div class="row">
+        <label><span data-t="take"></span><input id="b-take" inputmode="numeric" maxlength="2" value="1"></label>
+        <label><span data-t="pay"></span><input id="b-pay" inputmode="numeric" maxlength="2" value="1"></label>
+      </div>
+      <output id="b-result"></output>
+    </fieldset>
+  </div>
+  <p id="verdict" aria-live="polite"></p>
+  <section>
+    <h2 data-t="cart"></h2>
+    <label><span data-t="budget"></span><input id="budget" inputmode="decimal" maxlength="12"></label>
+    <label><span data-t="item"></span><input id="item-name" maxlength="60" autocomplete="off"></label>
+    <label><span data-t="total"></span><input id="item-total" inputmode="decimal" maxlength="12"></label>
+    <button id="add" type="button" data-t="add"></button>
+    <p id="invalid" class="warn" role="alert" data-t="invalid" hidden></p>
+    <ul id="list"></ul>
+    <p class="sum"><span data-t="total"></span>: <strong id="sum"></strong></p>
+    <p id="over" class="warn" role="alert" data-t="over" hidden></p>
+    <p id="storage" class="warn" role="alert" data-t="storage" hidden></p>
+    <button id="clear" type="button" data-t="clear"></button>
+  </section>
+</main>
+<footer>
+  <p data-t="privacy"></p>
+  <p>SUN CODE .dev Solutions · <a href="mailto:contact@digitalprojects.dev">contact@digitalprojects.dev</a> · MIT</p>
+</footer>
+<script src="app.js"></script>
+<script src="start.js"></script>
+</body>
+</html>
