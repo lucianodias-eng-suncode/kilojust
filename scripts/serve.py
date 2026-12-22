@@ -25,9 +25,9 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 
 def main():
-    root = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "target/webapp").resolve()
+    root = pathlib.Path("target/webapp").resolve()
     Handler.extra = headers_of(root)
-    address = ("127.0.0.1", int(sys.argv[2]) if len(sys.argv) > 2 else 8080)
+    address = ("127.0.0.1", int(sys.argv[1]) if len(sys.argv) > 1 else 8080)
     print(f"http://{address[0]}:{address[1]}/")
     http.server.ThreadingHTTPServer(address, functools.partial(Handler, directory=str(root))).serve_forever()
 
