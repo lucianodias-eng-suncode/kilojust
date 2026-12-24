@@ -1,10 +1,12 @@
 # Kilojust
 
+**Documents, English · Português · Français:** [Project brief](kilojust-dec-2026.pdf) · [User manual](docs/kilojust-manual-dec-2026.pdf) · [Quick guide](docs/kilojust-quick-guide-dec-2026.pdf)
+
 **Which one is really cheaper? An offline unit price comparator and budget cart, written in Java and compiled to JavaScript.**
 
 [![CI](https://github.com/lucianodias-eng-suncode/kilojust/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lucianodias-eng-suncode/kilojust/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/kilojust/releases/latest/download/kilojust.zip) · **[User guide](docs/USER-GUIDE.md)** · [Repository brief (PDF)](kilojust-dec-2026.pdf)
+> **MVP kit:** [download the zip](https://github.com/lucianodias-eng-suncode/kilojust/releases/latest/download/kilojust.zip) · **[User guide](docs/USER-GUIDE.md)**
 
 ## Overview
 
